@@ -1,9 +1,7 @@
 /videos
-/venv
-/suport
 /convertidos
-/converter
+/venv
 /__pycache__
 /.idea
-links.txt
-chromedriver.exe
+*.pyc
+.DS_Store
